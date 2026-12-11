@@ -1,0 +1,14 @@
+Alternation-Rank-owned sources: no license is granted by this repository publication.
+
+The Vendor/Complexitylib modules are the unmodified import closure of
+Complexitylib.Classes.Randomized.ApproximateCounting.Relative from
+SamuelSchlesinger/complexitylib-v1, revision
+3f4b5fee8bbd49721a5b70473c81bf3db2e7500d. See Vendor/Complexitylib/LICENSE
+for Apache 2.0.
+
+The Vendor/Cslib modules are the matching four modules from leanprover/cslib,
+revision 311d27ad8458b61e9b7461fc83a480e4be97aef2. See Vendor/Cslib/LICENSE
+for Apache 2.0.
+
+File-level copyright and attribution notices apply. External dependencies
+carry their respective upstream licenses.

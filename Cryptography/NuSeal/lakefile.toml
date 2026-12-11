@@ -1,0 +1,39 @@
+name = "nuseal"
+version = "1.0.0"
+defaultTargets = ["Statement", "Solution", "Paper", "Theoretical", "Audit"]
+
+[[require]]
+name = "complexitylib"
+git = "https://github.com/SamuelSchlesinger/complexitylib"
+rev = "3f4b5fee8bbd49721a5b70473c81bf3db2e7500d"
+
+[[lean_lib]]
+name = "Statement"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Challenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Paper"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "OAI"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Theoretical"
+globs = ["Theoretical", "Theoretical.+"]
+
+[[lean_lib]]
+name = "Audit"
+roots = ["Audit.ScalarRoots", "Audit.TheoreticalRoots", "Audit.PrintAxioms", "Audit.CheckNonvacuity", "Audit.CheckOriginalProfile", "Audit.TheoreticalSource", "Audit.CircuitBounds", "Audit.SizeTables"]
+
+[[lean_lib]]
+name = "MathlibImports"

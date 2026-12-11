@@ -1,0 +1,47 @@
+name = "alternation-rank"
+version = "1.0.0"
+defaultTargets = ["Statement", "Solution", "Paper", "Theoretical", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c55e6e786f49471c72fbddbec5415808896aec1e"
+
+[[lean_lib]]
+name = "Cslib"
+srcDir = "Vendor"
+globs = ["Cslib.+"]
+leanOptions = { autoImplicit = true }
+
+[[lean_lib]]
+name = "Complexitylib"
+srcDir = "Vendor"
+globs = ["Complexitylib.+"]
+leanOptions = { autoImplicit = true }
+
+[[lean_lib]]
+name = "Statement"
+globs = ["Statement", "Statement.+"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Challenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Paper"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Theoretical"
+globs = ["Theoretical", "Theoretical.+"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Audit"
+roots = ["Audit.PaperRoots", "Audit.TheoreticalRoots", "Audit.PrintAxioms", "Audit.CheckNonvacuity", "Audit.TheoreticalSource"]
+leanOptions = { autoImplicit = false }

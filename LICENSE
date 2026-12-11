@@ -1,0 +1,12 @@
+License notices
+
+See Cryptography/NuSeal/LICENSE for the terms and attribution notices for
+NuSeal. The bundled OpenAI modules are covered by the Apache License,
+Version 2.0, in Cryptography/NuSeal/OAI/LICENSE.
+
+See Computer-Science/Alternation-Rank/LICENSE for the terms and attribution
+notices for Alternation-Rank. The bundled libraries have separate notices in
+Computer-Science/Alternation-Rank/Vendor/Complexitylib/LICENSE and
+Computer-Science/Alternation-Rank/Vendor/Cslib/LICENSE.
+
+Dependencies are distributed under their own upstream licenses.
