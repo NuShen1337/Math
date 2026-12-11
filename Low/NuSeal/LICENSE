@@ -1,0 +1,8 @@
+NuSeal-owned sources: no license is granted by this repository publication.
+
+The OAI/ modules derive from openai/math, revision
+adc7f1241b42e322a6451854ab7e4b4c146bf78a. See OAI/LICENSE for Apache 2.0.
+The NuSeal distribution adapts OAI/Computability/UniqueGames/Model.lean
+and OAI/Computability/UniqueGames/Foundations/Conditioning.lean for the
+pinned Lean toolchain. File-level copyright and attribution notices apply.
+External dependencies carry their respective upstream licenses.

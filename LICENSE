@@ -1,0 +1,7 @@
+License notices
+
+NuSeal: see Low/NuSeal/LICENSE for the terms and attribution notices for the
+project. The bundled OpenAI modules are covered by the Apache License,
+Version 2.0, in Low/NuSeal/OAI/LICENSE.
+
+Dependencies are distributed under their own upstream licenses.
