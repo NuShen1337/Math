@@ -9,4 +9,7 @@ notices for Alternation-Rank. The bundled libraries have separate notices in
 Computer-Science/Alternation-Rank/Vendor/Complexitylib/LICENSE and
 Computer-Science/Alternation-Rank/Vendor/Cslib/LICENSE.
 
+See Boundary-Domains/LICENSE for the notice for all three volumes and the
+shared BoundaryDomains Lean library.
+
 Dependencies are distributed under their own upstream licenses.
